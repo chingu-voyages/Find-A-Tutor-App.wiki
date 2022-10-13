@@ -14,7 +14,7 @@
       - pass: `123456`
       - database: `bears-local-db`
 
-## Setting up database
+## Ways of setting up a mysql database
 
 **Docker**
 - Install Docker
