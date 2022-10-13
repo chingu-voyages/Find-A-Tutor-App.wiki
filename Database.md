@@ -1,0 +1,39 @@
+# Database
+
+## First time backend setup
+1. Copy contents of `sample.env` into a new file named `.env`
+2. Set MySQL URL inside `DATABASE_URL=''`
+3. Run database
+4. Apply schema to database
+  - Run `prisma migrate dev` (if using local database)
+  - Run `npx prisma db push` (if using hosted database like planetscale)
+5. View database contents
+  - Run `prisma studio` (if using local database)
+  - Visit localhost:3307
+    - username: `root`
+    - pass: `123456`
+    - database: `bears-local-db`
+
+## Setting up database
+
+**Docker**
+- Install Docker
+  - [Windows](https://docs.docker.com/desktop/install/windows-install/)
+  - [Mac](https://docs.docker.com/desktop/install/mac-install/)
+  - [Linux](https://docs.docker.com/desktop/install/linux-install/)
+- Run `npm run db:docker:up` to start database
+- Run `npm run db:docker:down` to shut down database
+
+**PlanetScale**
+- [Setup account](https://planetscale.com/docs/onboarding/create-an-account)
+- Create database
+- Click Connect
+<details>
+  <summary>Copy `DATABASE_URL` and paste it into your `.env` file</summary>
+
+  
+  ![image](https://user-images.githubusercontent.com/14286113/195624867-f4753361-5f03-43c6-bd7e-00ef74bf3352.png)
+</details>
+
+**Local MySQL Installation**
+- Refer to [guide](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/)
