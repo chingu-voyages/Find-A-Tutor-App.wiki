@@ -5,14 +5,14 @@
 2. Set MySQL URL inside `DATABASE_URL=''`
 3. Run database
 4. Apply schema to database
-  - Run `prisma migrate dev` (if using local database)
-  - Run `npx prisma db push` (if using hosted database like planetscale)
+    - Run `prisma migrate dev` (if using local database)
+    - Run `npx prisma db push` (if using hosted database like planetscale)
 5. View database contents
-  - Run `prisma studio` (if using local database)
-  - Visit localhost:3307
-    - username: `root`
-    - pass: `123456`
-    - database: `bears-local-db`
+    - Run `prisma studio` (if using local database)
+    - Visit localhost:3307
+      - username: `root`
+      - pass: `123456`
+      - database: `bears-local-db`
 
 ## Setting up database
 
