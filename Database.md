@@ -14,9 +14,9 @@
       - pass: `123456`
       - database: `bears-local-db`
 
-## Ways of setting up a mysql database
+## Methods for setting up MySQL database
 
-**Docker**
+**A. Docker**
 - Install Docker
   - [Windows](https://docs.docker.com/desktop/install/windows-install/)
   - [Mac](https://docs.docker.com/desktop/install/mac-install/)
@@ -24,7 +24,7 @@
 - Run `npm run db:docker:up` to start database
 - Run `npm run db:docker:down` to shut down database
 
-**PlanetScale**
+**B. PlanetScale**
 - [Setup account](https://planetscale.com/docs/onboarding/create-an-account)
 - Create database
 - Click Connect
@@ -35,5 +35,5 @@
   ![image](https://user-images.githubusercontent.com/14286113/195624867-f4753361-5f03-43c6-bd7e-00ef74bf3352.png)
 </details>
 
-**Local MySQL Installation**
+**C. Local MySQL Installation**
 - Refer to [guide](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/)
