@@ -3,6 +3,7 @@
 ## First time backend setup
 1. Copy contents of `sample.env` into a new file named `.env`
 2. Set MySQL URL inside `DATABASE_URL=''`
+    - URL format: `connector:://user:password@host:port/database`
 3. Run database
 4. Apply schema to database
     - Run `prisma migrate dev` (if using local database)
