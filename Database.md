@@ -43,5 +43,5 @@
 
 - Run `npx prisma migrate dev` (*Local database*)
   -  *Planetscale*: run `npx prisma db push`
-    - Create a deploy request to merge changes into your `main` db branch (see (link)[https://planetscale.com/docs/tutorials/prisma-quickstart#deploy-development-branch-to-production])
+    - Create a deploy request to merge changes into your `main` db branch (see [link](https://planetscale.com/docs/tutorials/prisma-quickstart#deploy-development-branch-to-production))
 - Run `npx prisma studio` to confirm the changes to the schema have been applied to the database
