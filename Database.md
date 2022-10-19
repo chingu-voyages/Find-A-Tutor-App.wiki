@@ -9,7 +9,7 @@
     - Run `npx prisma migrate dev` (if using local database)
     - Run `npx prisma db push` (if using hosted database like planetscale)
 5. View database contents
-    - Run `prisma studio` (if using local database)
+    - Run `npx prisma studio` (if using local database)
     - Visit localhost:3307
       - username: `root`
       - pass: `123456`
