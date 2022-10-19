@@ -6,7 +6,7 @@
     - URL format: `connector:://user:password@host:port/database`
 3. Run database
 4. Apply schema to database
-    - Run `prisma migrate dev` (if using local database)
+    - Run `npx prisma migrate dev` (if using local database)
     - Run `npx prisma db push` (if using hosted database like planetscale)
 5. View database contents
     - Run `prisma studio` (if using local database)
