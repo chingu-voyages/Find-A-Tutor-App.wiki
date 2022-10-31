@@ -1,5 +1,12 @@
 # Notes on Auth
 
+## Sources
+- [freecodecamp nest.js guide](https://www.youtube.com/watch?v=GHTA143_b-s)
+- [authentication docs](https://docs.nestjs.com/security/authentication)
+
+## Info
+_todo..._
+
 ## Implementation
 
 ### Setup (install packages & create files)
